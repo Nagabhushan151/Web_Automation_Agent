@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+artifacts/screenshots/*
+artifacts/inspections/*
+!artifacts/screenshots/.gitkeep
+!artifacts/inspections/.gitkeep
+src/artifacts

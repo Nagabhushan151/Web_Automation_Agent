@@ -1,0 +1,9 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Dynamic fixture</title></head>
+<body><h1>Dynamic controls</h1><div id="target"></div>
+<script>
+setTimeout(() => {
+ const b=document.createElement('button'); b.textContent='Loaded later';
+ document.querySelector('#target').appendChild(b);
+}, 250);
+</script></body></html>

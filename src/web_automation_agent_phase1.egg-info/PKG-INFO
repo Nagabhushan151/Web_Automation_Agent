@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: web-automation-agent-phase1
+Version: 0.1.0
+Summary: Phase 1 website exploration and element extraction engine
+Requires-Python: >=3.12
